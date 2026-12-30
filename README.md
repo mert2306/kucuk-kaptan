@@ -1,5 +1,18 @@
 # Küçük Kaptan
 
+**[v6’yı oyna](https://mert2306.github.io/kucuk-kaptan/)** · Mobil ve masaüstü
+
+## Önceki sürümler
+
+- [v5](https://mert2306.github.io/kucuk-kaptan/KucukKaptan-v5.html)
+- [v4](https://mert2306.github.io/kucuk-kaptan/KucukKaptan-v4.html)
+- [Düşüş](https://mert2306.github.io/kucuk-kaptan/KucukKaptan-Dusus.html)
+- [Kâğıt](https://mert2306.github.io/kucuk-kaptan/KucukKaptan-Kagit.html)
+- [İlk HTML sürümü](https://mert2306.github.io/kucuk-kaptan/KucukKaptan.html)
+- [Unity ve Windows prototipi v0.1](https://github.com/mert2306/kucuk-kaptan/releases/tag/unity-v0.1) · İndirilebilir ZIP
+
+## Nasıl oynanır?
+
 Kâğıttan bir kahramanla oynanan kısa bir HTML5 oyunu. Tarayıcıda index.html dosyasını aç. Kurulum ya da harici bağlantı gerekmez.
 
 Yıldız avında 12 saniyede üç yıldız topla. Ortadaki yıldız için zıpla. Serbest oyunda karaktere dokunarak düşme ve buruşma animasyonunu deneyebilirsin.
