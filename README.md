@@ -1,9 +1,10 @@
 # Küçük Kaptan
 
-**[v6’yı oyna](https://mert2306.github.io/kucuk-kaptan/)** · Mobil ve masaüstü
+**[v10’u oyna](https://mert2306.github.io/kucuk-kaptan/)** · Mobil ve masaüstü · [v10 bağlantısı](https://mert2306.github.io/kucuk-kaptan/KucukKaptan-v10.html)
 
 ## Önceki sürümler
 
+- [v6](https://mert2306.github.io/kucuk-kaptan/KucukKaptan-v6.html)
 - [v5](https://mert2306.github.io/kucuk-kaptan/KucukKaptan-v5.html)
 - [v4](https://mert2306.github.io/kucuk-kaptan/KucukKaptan-v4.html)
 - [Düşüş](https://mert2306.github.io/kucuk-kaptan/KucukKaptan-Dusus.html)
@@ -15,13 +16,13 @@
 
 Kâğıttan bir kahramanla oynanan kısa bir HTML5 oyunu. Tarayıcıda index.html dosyasını aç. Kurulum ya da harici bağlantı gerekmez.
 
-Yıldız avında 12 saniyede üç yıldız topla. Ortadaki yıldız için zıpla. Serbest oyunda karaktere dokunarak düşme ve buruşma animasyonunu deneyebilirsin.
+Yıldız avında 12 saniyede üç yıldız topla. Ortadaki yıldız için zıpla. Serbest oyunda karaktere dokunarak kuklanın iplerini koparabilirsin. Kukla yere düştüğünde başının üstünde yıldızlar döner.
 
 ## Kontroller
 
 - A / D veya yön tuşları ile yürü, Shift ile koş, boşluk ile zıpla.
 - F ile yumruk at, H ile darbe al, V ile sevin.
-- G veya K ile düşüp buruş, R ile yeniden dene.
+- G veya K ile ipleri kopar, R ile ayağa kalk.
 - ESC ile duraklat. Dokunmatik ekranlarda oyun altındaki düğmeleri kullan.
 
 Tüm çizimler, stiller ve oyun kodu index.html içinde yer alır. GitHub Pages için main dalının kök dizini kullanılabilir.
