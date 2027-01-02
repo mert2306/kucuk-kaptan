@@ -1,9 +1,10 @@
 # Küçük Kaptan
 
-**[v10’u oyna](https://mert2306.github.io/kucuk-kaptan/)** · Mobil ve masaüstü · [v10 bağlantısı](https://mert2306.github.io/kucuk-kaptan/KucukKaptan-v10.html)
+**[v11’i oyna](https://mert2306.github.io/kucuk-kaptan/)** · Mobil ve masaüstü · [v11 bağlantısı](https://mert2306.github.io/kucuk-kaptan/KucukKaptan-v11.html)
 
 ## Önceki sürümler
 
+- [v10](https://mert2306.github.io/kucuk-kaptan/KucukKaptan-v10.html)
 - [v6](https://mert2306.github.io/kucuk-kaptan/KucukKaptan-v6.html)
 - [v5](https://mert2306.github.io/kucuk-kaptan/KucukKaptan-v5.html)
 - [v4](https://mert2306.github.io/kucuk-kaptan/KucukKaptan-v4.html)
@@ -15,6 +16,8 @@
 ## Nasıl oynanır?
 
 Kâğıttan bir kahramanla oynanan kısa bir HTML5 oyunu. Tarayıcıda index.html dosyasını aç. Kurulum ya da harici bağlantı gerekmez.
+
+Üst menüden **Gündüz** veya **Gece** seç. Ayar hem çocuk odasında hem oyuncak şehirde geçerlidir. Tarayıcı izin veriyorsa sonraki açılışta son seçimin kullanılır.
 
 Yıldız avında 12 saniyede üç yıldız topla. Ortadaki yıldız için zıpla. Serbest oyunda karaktere dokunarak kuklanın iplerini koparabilirsin. Kukla yere düştüğünde başının üstünde yıldızlar döner.
 
